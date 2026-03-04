@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game-Based Learning in het Onderwijs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .tab-active {
+            border-bottom: 3px solid #3b82f6;
+            color: #1e3a8a;
+            font-weight: 700;
+        }
+
+        .step-content {
+            display: none;
+        }
+
+        .step-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Game-Based Learning</h1>
+            <p class="text-xl opacity-90 font-light">Van 'spelen in de klas' naar betekenisvolle didactiek. Een gids voor de moderne docent.</p>
+            <div class="mt-8">
+                <a href="#concept" class="bg-white text-blue-700 px-6 py-3 rounded-full font-bold hover:bg-blue-50 transition">Ontdek de Theorie</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        
+        <!-- Section: Conceptuele Verheldering -->
+        <section id="concept" class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center">GBL vs. Gamificatie</h2>
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-8 border-b md:border-b-0 md:border-r border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold">Gamificatie</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">Het toevoegen van spelelementen (punten, badges, leaderboards) aan een niet-spelcontext om motivatie te verhogen.</p>
+                    <ul class="mt-4 space-y-2 text-sm text-gray-500">
+                        <li>• Extrinsieke motivatie</li>
+                        <li>• Focus op het proces rondom de leerstof</li>
+                        <li>• Voorbeeld: Duolingo of een klassement voor huiswerk</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 p-8 bg-blue-50">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-600 p-3 rounded-lg mr-4 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold">Game-Based Learning</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed font-semibold">Het gebruik van een volledige game als voertuig voor het leerproces. De game IS de leeromgeving.</p>
+                    <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                        <li>• Intrinsieke motivatie door gameplay</li>
+                        <li>• Leren door doen, falen en experimenteren</li>
+                        <li>• Voorbeeld: Minecraft Education of een simulatiegame</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: De Kracht van GBL -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold mb-12 text-center">Waarom werkt het?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover">
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">Veilige Faalomgeving</h4>
+                    <p class="text-gray-600 text-sm">In een game is falen 'part of the process'. Dit stimuleert een growth mindset bij studenten.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover">
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">Directe Feedback</h4>
+                    <p class="text-gray-600 text-sm">Spelers zien direct de consequenties van hun keuzes, wat cruciaal is voor diepgaand leren.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md card-hover">
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">Flow & Engagement</h4>
+                    <p class="text-gray-600 text-sm">Door de juiste balans tussen uitdaging en vaardigheid bereiken leerlingen een staat van diepe focus.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Interactieve Toolbox -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold mb-8 text-center">De GBL Toolbox</h2>
+            <div class="flex border-b border-gray-200 mb-8 overflow-x-auto">
+                <button onclick="showTab('sandbox')" id="tab-sandbox" class="tab-btn px-6 py-3 tab-active whitespace-nowrap">Sandbox Games</button>
+                <button onclick="showTab('simulatie')" id="tab-simulatie" class="tab-btn px-6 py-3 whitespace-nowrap">Simulaties</button>
+                <button onclick="showTab('narratief')" id="tab-narratief" class="tab-btn px-6 py-3 whitespace-nowrap">Narratieve Games</button>
+            </div>
+
+            <div id="content-sandbox" class="tab-content">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Vrijheid om te Creëren</h3>
+                        <p class="text-gray-600 mb-4">In sandbox games zijn er geen vaste paden. Studenten bouwen systemen, werelden of oplossingen.</p>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <span class="font-bold text-blue-700">Voorbeeld:</span> Minecraft Education Edition voor geschiedenis (reconstructie) of wiskunde (oppervlakte berekenen).
+                        </div>
+                    </div>
+                    <div class="bg-gray-200 h-64 rounded-xl flex items-center justify-center italic text-gray-500">
+                        [Visualisatie van een blokkenwereld]
+                    </div>
+                </div>
+            </div>
+
+            <div id="content-simulatie" class="tab-content hidden">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Complexe Systemen Begrijpen</h3>
+                        <p class="text-gray-600 mb-4">Simulaties laten studenten experimenteren met variabelen in een gecontroleerde, realistische omgeving.</p>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <span class="font-bold text-blue-700">Voorbeeld:</span> 'SimCity' voor stadsplanning of 'Kerbal Space Program' voor natuurkunde en aerodynamica.
+                        </div>
+                    </div>
+                    <div class="bg-gray-200 h-64 rounded-xl flex items-center justify-center italic text-gray-500">
+                        [Visualisatie van een controlepaneel]
+                    </div>
+                </div>
+            </div>
+
+            <div id="content-narratief" class="tab-content hidden">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Empathie & Ethiek</h3>
+                        <p class="text-gray-600 mb-4">Narratieve games draaien om verhaal en keuzes, vaak met morele dilemma's die aanzetten tot reflectie.</p>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <span class="font-bold text-blue-700">Voorbeeld:</span> 'Papers, Please' voor discussies over ethiek, recht en bureaucratie.
+                        </div>
+                    </div>
+                    <div class="bg-gray-200 h-64 rounded-xl flex items-center justify-center italic text-gray-500">
+                        [Visualisatie van een dialoogvenster]
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: De Interactieve Docent-Check -->
+        <section class="bg-white rounded-3xl p-8 md:p-12 shadow-2xl border border-blue-100">
+            <h2 class="text-3xl font-bold mb-4 text-center">Check: Is deze game geschikt?</h2>
+            <p class="text-center text-gray-500 mb-10">Doorloop deze 4 stappen om de educatieve waarde te bepalen.</p>
+            
+            <div id="quiz-container">
+                <!-- Step 1 -->
+                <div id="step-1" class="step-content active">
+                    <div class="text-center">
+                        <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-bold">Stap 1</span>
+                        <h3 class="text-xl font-bold mt-4 mb-6">Sluiten de leerdoelen aan bij de kernmechanieken van het spel?</h3>
+                        <div class="flex flex-col md:flex-row justify-center gap-4">
+                            <button onclick="nextStep(2)" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">Ja, de gameplay IS het leerproces</button>
+                            <button onclick="showFeedback('De game is waarschijnlijk slechts een leuke afleiding. Zoek een game waarbij de acties die je doet direct linken aan je doel.')" class="bg-gray-200 text-gray-700 px-8 py-3 rounded-lg hover:bg-gray-300 transition">Nee, het is meer een beloning</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div id="step-2" class="step-content">
+                    <div class="text-center">
+                        <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-bold">Stap 2</span>
+                        <h3 class="text-xl font-bold mt-4 mb-6">Is er ruimte voor debriefing en reflectie?</h3>
+                        <div class="flex flex-col md:flex-row justify-center gap-4">
+                            <button onclick="nextStep(3)" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">Ja, we bespreken de keuzes na de sessie</button>
+                            <button onclick="showFeedback('Zonder debriefing is GBL slechts entertainment. Zorg voor een gestructureerde reflectie na afloop.')" class="bg-gray-200 text-gray-700 px-8 py-3 rounded-lg hover:bg-gray-300 transition">Nee, we spelen alleen</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div id="step-3" class="step-content">
+                    <div class="text-center">
+                        <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-bold">Stap 3</span>
+                        <h3 class="text-xl font-bold mt-4 mb-6">Is de leercurve van de game (UI/Controls) niet te steil?</h3>
+                        <div class="flex flex-col md:flex-row justify-center gap-4">
+                            <button onclick="nextStep(4)" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">Ja, ze kunnen snel aan de slag</button>
+                            <button onclick="showFeedback('Als de leerlingen meer tijd kwijt zijn aan het leren van de knoppen dan aan de inhoud, verlies je de focus. Kies een simpeler spel.')" class="bg-gray-200 text-gray-700 px-8 py-3 rounded-lg hover:bg-gray-300 transition">Nee, het is erg complex</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div id="step-4" class="step-content">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-green-600 mb-4">🏆 GBL Groen Licht!</h3>
+                        <p class="text-gray-600 mb-6">Deze game lijkt een sterke didactische match te zijn. Vergeet niet om als docent de rol van facilitator op je te nemen tijdens het spelen.</p>
+                        <button onclick="resetSteps()" class="text-blue-600 font-bold underline">Opnieuw checken</button>
+                    </div>
+                </div>
+
+                <!-- Feedback Message -->
+                <div id="feedback-msg" class="hidden mt-8 p-6 bg-yellow-50 border-l-4 border-yellow-400 text-yellow-800">
+                    <p id="feedback-text"></p>
+                    <button onclick="resetSteps()" class="mt-4 text-sm font-bold underline">Probeer het opnieuw</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12 px-4 mt-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-xl font-bold mb-4">Project NPULS x Radiant</h3>
+            <p class="text-gray-400 text-sm mb-6">Ontwikkeld voor de Pabo (Hogeschool de Kempel) door een AI-assistent ter inspiratie van onderwijskundige innovatie.</p>
+            <div class="flex justify-center space-x-4">
+                <div class="h-1 w-20 bg-blue-600 rounded"></div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab Systeem
+        function showTab(tabId) {
+            // Verberg alle content
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            // Toon geselecteerde content
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+
+            // Update tab styling
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('tab-active');
+            });
+            document.getElementById('tab-' + tabId).classList.add('tab-active');
+        }
+
+        // Quiz Systeem
+        function nextStep(step) {
+            document.querySelectorAll('.step-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById('step-' + step).classList.add('active');
+            document.getElementById('feedback-msg').classList.add('hidden');
+        }
+
+        function showFeedback(text) {
+            document.querySelectorAll('.step-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById('feedback-msg').classList.remove('hidden');
+            document.getElementById('feedback-text').innerText = text;
+        }
+
+        function resetSteps() {
+            nextStep(1);
+        }
+    </script>
+</body>
+</html>
